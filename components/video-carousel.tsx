@@ -94,7 +94,9 @@ export default function VideoCarousel({ videos, className }: VideoCarouselProps)
             }`}
           >
             <video
-              ref={(el) => (videoRefs.current[index] = el)}
+              ref={(el) => {
+                videoRefs.current[index] = el
+              }}
               src={video.src}
               poster={video.poster}
               className="w-full h-full object-cover"

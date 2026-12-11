@@ -57,7 +57,6 @@ export const translations: Record<Language, TranslationDictionary> = {
       "We provide a comprehensive range of services designed to meet the diverse needs of our global clients.",
 
     // Projects section
-    featuredProjects: "Featured Projects",
     projectsText: "Explore some of our recent projects across various service areas.",
     commercialLED: "Commercial LED Installation",
     commercialLEDDesc: "Energy-efficient lighting solution for a major retail chain",
@@ -66,7 +65,6 @@ export const translations: Record<Language, TranslationDictionary> = {
     officeBuildingDesc: "Modern office space with sustainable design features",
     digitalBillboard: "Digital Billboard Network",
     digitalBillboardDesc: "High-impact advertising solution in prime urban locations",
-    viewAllProjects: "View All Projects",
 
     // Partners section
     ourPartners: "Our Partners",
@@ -81,8 +79,6 @@ export const translations: Record<Language, TranslationDictionary> = {
     // Ego Water page
     egoWaterTitle: "Natural Mineral Water",
     egoWaterSubtitle: "Premium quality natural mineral water with perfect pH balance",
-    exploreProducts: "Explore Products",
-    visitOfficialWebsite: "Visit Official Website",
     pureNaturalGoodness: "Pure Natural Goodness",
     egoWaterIntro:
       "Ego Water is premium natural mineral water sourced from pristine underground springs. Our water undergoes a natural filtration process through layers of rock, enriching it with essential minerals while maintaining perfect purity.",
@@ -95,8 +91,6 @@ export const translations: Record<Language, TranslationDictionary> = {
     discoverMoreEgo: "Discover more about Ego Water on our official websites available in multiple languages.",
     ourProductRange: "Our Product Range",
     exploreSelection: "Explore our selection of premium natural mineral water products",
-    premiumQuality: "Premium Quality",
-    details: "Details",
     egoWaterContains: "One Liter of Ego Water Contains",
     perfectBalanceMinerals: "The perfect balance of essential minerals for optimal hydration",
     mineralComposition: "Mineral Composition",
@@ -114,7 +108,7 @@ export const translations: Record<Language, TranslationDictionary> = {
     pureNaturalDesc:
       "Sourced from protected natural springs and filtered through layers of rock, Ego Water is pure, clean, and free from contaminants.",
     ecoFriendlyPackaging: "Eco-Friendly Packaging",
-    ecoFriendlyDesc:
+    egoEcoFriendlyDesc:
       "At Ego Water, we're committed to environmental sustainability. Our bottles are designed to minimize environmental impact while ensuring the quality and freshness of our water.",
     recyclableMaterials: "Recyclable Materials",
     recyclableMaterialsDesc:
@@ -143,7 +137,6 @@ export const translations: Record<Language, TranslationDictionary> = {
     kingsChoiceSubtitle: "Premium natural juices specially crafted for your canine companion",
     officialDealer: "Official Dealer for Macedonia",
     exploreProducts: "Explore Products",
-    visitOfficialWebsite: "Visit Official Website",
     naturalGoodness: "Nourish Your Dog with Natural Goodness",
     kingsChoiceIntro:
       "King's Choice offers premium quality, 100% natural juices specially formulated for dogs. As the exclusive dealer for Macedonia, in partnership with kingschoice.rs, we provide these exceptional products directly to Macedonian pet owners.",
@@ -242,7 +235,6 @@ export const translations: Record<Language, TranslationDictionary> = {
     whyChooseImpuls: "Why Choose Impuls for Your Lighting Needs",
     whyChooseImpulsSubtitle:
       "As an official dealer of world-renowned lighting brands, we offer unparalleled expertise and product selection",
-    authorizedDealer: "Authorized Dealer",
     authorizedDealerDesc:
       "We are officially authorized dealers for premium lighting brands, ensuring you get genuine products with full warranty.",
     originalProducts: "Original products with manufacturer warranty",
@@ -259,7 +251,6 @@ export const translations: Record<Language, TranslationDictionary> = {
     ongoingMaintenance: "Ongoing maintenance and support",
     brandPartners: "Our Premium Brand Partners",
     brandPartnersSubtitle: "We partner with the world's leading lighting manufacturers to bring you the best products",
-    officialWebsite: "Official Website",
     viewShowcase: "View Showcase",
     lightingForEverySpace: "Lighting Solutions for Every Space",
     lightingForEverySpaceSubtitle:
@@ -311,7 +302,7 @@ export const translations: Record<Language, TranslationDictionary> = {
     waterproofLighting: "Waterproof industrial lighting",
     explosionProofSolutions: "Explosion-proof solutions",
     retailHospitalityCategory: "Retail & Hospitality",
-    retailHospitalityDesc:
+    retailHospitalityReferenceDesc:
       "We've enhanced customer experiences at TINEX, Royal House, AMC City Mall, and Hotel Alex Palace.",
     accentDisplayLighting: "Accent and display lighting",
     decorativeLEDFixtures: "Decorative LED fixtures",
@@ -321,7 +312,7 @@ export const translations: Record<Language, TranslationDictionary> = {
     corporateOffice: "Corporate Office",
     corporateOfficeDesc: "Complete lighting solution for a modern office space using SHEENLY LED panels.",
     industrialWarehouseProject: "Industrial Warehouse",
-    industrialWarehouseDesc: "Energy-efficient lighting upgrade for a large distribution center.",
+    industrialWarehouseProjectDesc: "Energy-efficient lighting upgrade for a large distribution center.",
     retailShoppingCenter: "Retail Shopping Center",
     retailShoppingCenterDesc: "Custom lighting design for a premium retail environment enhancing product displays.",
     viewAllProjects: "View All Projects",
@@ -334,8 +325,6 @@ export const translations: Record<Language, TranslationDictionary> = {
     // Mediterraneo page
     mediterraneoTitle: "Mediterraneo Home Collection",
     mediterraneoSubtitle: "",
-    viewCatalog: "View Catalog",
-    visitOfficialWebsite: "Visit Official Website",
     bringMediterranean: "Bring the Mediterranean to Your Table",
     mediterraneoIntro:
       "Mediterraneo offers a stunning collection of authentic Mediterranean home goods that bring the warmth, color, and elegance of Mediterranean culture to your home.",
@@ -350,7 +339,6 @@ export const translations: Record<Language, TranslationDictionary> = {
     catalogDesc:
       "Discover our complete range of Mediterranean trays, bowls, and table cloths in our interactive catalog.",
     openOnlineCatalog: "Open Online Catalog",
-    downloadPDF: "Download PDF",
     visitOurWebsite: "Visit Our Official Website",
     visitWebsiteDesc: "Discover our complete collection of Mediterranean home goods at our official website.",
     featuredCollection: "Featured Collection",
@@ -394,7 +382,6 @@ export const translations: Record<Language, TranslationDictionary> = {
     terapotTitle: "Official Terapot Dealership",
     terapotSubtitle: "Handcrafted Fiberglass Pots for Timeless Durability",
     viewCatalog: "View Catalog",
-    visitOfficialWebsite: "Visit Official Website",
     terapotIntroTitle: "Authorized Dealer",
     terapotIntroText1:
       "Impuls International is proud to be an official dealership for Terapot, a premier manufacturer of high-quality fiberglass planters. As an authorized dealer, we offer the complete range of Terapot products with full manufacturer warranty and support.",
@@ -534,8 +521,6 @@ export const translations: Record<Language, TranslationDictionary> = {
     readyToMakeImpact: "Ready to Make an Impact?",
     readyToMakeImpactText:
       "Contact our team today to discuss your billboard advertising needs and discover how we can help you reach your target audience effectively.",
-    phone: "Phone",
-    email: "Email",
     billboardsEmail: "info@impuls-international.com",
     hoverToSee: "Hover to see",
 
@@ -563,7 +548,7 @@ export const translations: Record<Language, TranslationDictionary> = {
     mixedUseBuilding: "Mixed-use building with commercial and residential spaces",
     primeLocation: "Prime city location with excellent accessibility",
     buildingFeatures: "Building Features:",
-    commercialSpaces: "Commercial spaces on ground floor",
+    constructionCommercialSpaces: "Commercial spaces on ground floor",
     residentialApartments: "Residential apartments on upper floors",
     rooftopTerrace: "Rooftop terrace with panoramic views",
     modernDesignMaterials: "Modern design with premium materials",
@@ -814,7 +799,6 @@ export const translations: Record<Language, TranslationDictionary> = {
       "Обезбедуваме сеопфатен спектар на услуги дизајнирани да ги задоволат различните потреби на нашите глобални клиенти.",
 
     // Projects section
-    featuredProjects: "Истакнати проекти",
     projectsText: "Истражете некои од нашите неодамнешни проекти во различни области на услуги.",
     commercialLED: "Комерцијална LED инсталација",
     commercialLEDDesc: "Енергетски ефикасно решение за осветлување за голем малопродажен синџир",
@@ -823,7 +807,6 @@ export const translations: Record<Language, TranslationDictionary> = {
     officeBuildingDesc: "Модерен канцелариски простор со одржливи карактеристики на дизајн",
     digitalBillboard: "Мрежа на дигитални билборди",
     digitalBillboardDesc: "Решение за рекламирање со висок импакт на примарни урбани локации",
-    viewAllProjects: "Погледнете ги сите проекти",
 
     // Partners section
     ourPartners: "Нашите партнери",
@@ -838,8 +821,6 @@ export const translations: Record<Language, TranslationDictionary> = {
     // Ego Water page
     egoWaterTitle: "Природна Минерална Вода",
     egoWaterSubtitle: "Премиум квалитет на природна минерална вода со совршен pH баланс",
-    exploreProducts: "Истражете ги производите",
-    visitOfficialWebsite: "Посетете ја официјалната веб-страница",
     pureNaturalGoodness: "Чиста Природна Добрина",
     egoWaterIntro:
       "Его Вода е премиум природна минерална вода која потекнува од чисти подземни извори. Нашата вода поминува низ природен процес на филтрација низ слоеви на карпи, збогатувајќи ја со есенцијални минерали додека одржува совршена чистота.",
@@ -852,8 +833,6 @@ export const translations: Record<Language, TranslationDictionary> = {
     discoverMoreEgo: "Откријте повеќе за Его Вода на нашите официјални веб-страници достапни на повеќе јазици.",
     ourProductRange: "Нашиот асортиман на производи",
     exploreSelection: "Истражете ја нашата селекција на премиум природни минерални води",
-    premiumQuality: "Премиум Квалитет",
-    details: "Детали",
     egoWaterContains: "Еден литар Его Вода содржи",
     perfectBalanceMinerals: "Совршен баланс на есенцијални минерали за оптимална хидратација",
     mineralComposition: "Минерален состав",
@@ -871,7 +850,7 @@ export const translations: Record<Language, TranslationDictionary> = {
     pureNaturalDesc:
       "Потекнува од заштитени природни извори и филтрирана низ слоеви на карпи, Его Вода е чиста, бистра и без загадувачи.",
     ecoFriendlyPackaging: "Еколошко пакување",
-    ecoFriendlyDesc:
+    egoEcoFriendlyDesc:
       "Во Его Вода, ние сме посветени на еколошката одржливост. Нашите шишиња се дизајнирани да го минимизираат влијанието врз животната средина, истовремено обезбедувајќи квалитет и свежина на нашата вода.",
     recyclableMaterials: "Материјали за рециклирање",
     recyclableMaterialsDesc:
@@ -900,7 +879,6 @@ export const translations: Record<Language, TranslationDictionary> = {
     kingsChoiceSubtitle: "Премиум природни сокови специјално создадени за вашиот кучешки придружник",
     officialDealer: "Официјален дистрибутер за Македонија",
     exploreProducts: "Истражете ги производите",
-    visitOfficialWebsite: "Посетете ја официјалната веб-страница",
     naturalGoodness: "Нахранете го вашето куче со природна добрина",
     kingsChoiceIntro:
       "King's Choice нуди премиум квалитет, 100% природни сокови специјално формулирани за кучиња. Како ексклузивен дистрибутер за Македонија, во партнерство со kingschoice.rs, ние ги обезбедуваме овие исклучителни производи директно на македонските сопственици на миленици.",
@@ -1003,7 +981,6 @@ export const translations: Record<Language, TranslationDictionary> = {
     whyChooseImpuls: "Зошто да го изберете Импулс за вашите потреби за осветлување",
     whyChooseImpulsSubtitle:
       "Како официјален дистрибутер на светски познати брендови за осветлување, нудиме ненадминато стручно знаење и избор на производи",
-    authorizedDealer: "Овластен дистрибутер",
     authorizedDealerDesc:
       "Ние сме официјално овластени дистрибутери за премиум брендови за осветлување, обезбедувајќи ви оригинални производи со целосна гаранција.",
     originalProducts: "Оригинални производи со гаранција од производителот",
@@ -1021,7 +998,6 @@ export const translations: Record<Language, TranslationDictionary> = {
     brandPartners: "Нашите премиум партнерски брендови",
     brandPartnersSubtitle:
       "Соработуваме со водечките светски производители на осветлување за да ви ги донесеме најдобрите производи",
-    officialWebsite: "Официјална веб-страница",
     viewShowcase: "Погледнете презентација",
     lightingForEverySpace: "Решенија за осветлување за секој простор",
     lightingForEverySpaceSubtitle:
@@ -1077,7 +1053,7 @@ export const translations: Record<Language, TranslationDictionary> = {
     waterproofLighting: "Водоотпорно индустриско осветлување",
     explosionProofSolutions: "Решенија отпорни на експлозија",
     retailHospitalityCategory: "Малопродажба и угостителство",
-    retailHospitalityDesc:
+    retailHospitalityReferenceDesc:
       "Го подобривме искуството на клиентите во ТИНЕКС, Ројал Хаус, АМЦ Сити Мол и Хотел Алекс Палас.",
     accentDisplayLighting: "Акцентно и изложбено осветлување",
     decorativeLEDFixtures: "Декоративни LED светилки",
@@ -1088,7 +1064,7 @@ export const translations: Record<Language, TranslationDictionary> = {
     corporateOfficeDesc:
       "Комплетно решение за осветлување за модерен канцелариски простор со користење на SHEENLY LED панели.",
     industrialWarehouseProject: "Индустриски магацин",
-    industrialWarehouseDesc: "Енергетски ефикасна надградба на осветлување за голем дистрибутивен центар.",
+    industrialWarehouseProjectDesc: "Енергетски ефикасна надградба на осветлување за голем дистрибутивен центар.",
     retailShoppingCenter: "Трговски центар",
     retailShoppingCenterDesc:
       "Прилагоден дизајн на осветлување за премиум малопродажна средина што ги подобрува изложбите на производи.",
@@ -1102,8 +1078,6 @@ export const translations: Record<Language, TranslationDictionary> = {
     // Mediterraneo page
     mediterraneoTitle: "Mediterraneo Колекција за Дом",
     mediterraneoSubtitle: "",
-    viewCatalog: "Погледнете каталог",
-    visitOfficialWebsite: "Посетете ја официјалната веб-страница",
     bringMediterranean: "Донесете го Медитеранот на вашата маса",
     mediterraneoIntro:
       "Mediterraneo нуди прекрасна колекција на автентични медитерански производи за дома кои ја носат топлината, бојата и елеганцијата на медитеранската култура во вашиот дом.",
@@ -1118,7 +1092,6 @@ export const translations: Record<Language, TranslationDictionary> = {
     catalogDesc:
       "Откријте го нашиот целосен асортиман на медитерански послужавници, чинии и чаршафи за маса во нашиот интерактивен каталог.",
     openOnlineCatalog: "Отворете онлајн каталог",
-    downloadPDF: "Преземете PDF",
     visitOurWebsite: "Посетете ја нашата официјална веб-страница",
     visitWebsiteDesc:
       "Откријте ја нашата целосна колекција на медитерански производи за дома на нашата официјална веб-страница.",
@@ -1163,7 +1136,6 @@ export const translations: Record<Language, TranslationDictionary> = {
     terapotTitle: "Официјален застапник на Terapot",
     terapotSubtitle: "Рачно изработени саксии од фиберглас за безвременска издржливост",
     viewCatalog: "Погледнете каталог",
-    visitOfficialWebsite: "Посетете ја официјалната веб-страница",
     terapotIntroTitle: "Овластен застапник",
     terapotIntroText1:
       "Импулс Интернационал е горд да биде официјален застапник на Terapot, премиер производител на висококвалитетни саксии од фиберглас. Како овластен застапник, ние го нудиме целосниот асортиман на Terapot производи со целосна гаранција и поддршка од производителот.",
@@ -1304,8 +1276,6 @@ export const translations: Record<Language, TranslationDictionary> = {
     readyToMakeImpact: "Подготвени да направите импакт?",
     readyToMakeImpactText:
       "Контактирајте го нашиот тим денес за да ги дискутирате вашите потреби за рекламирање на билборди и откријте како можеме да ви помогнеме ефективно да ја достигнете вашата целна публика.",
-    phone: "Телефон",
-    email: "Е-пошта",
     billboardsEmail: "info@impuls-international.com",
     hoverToSee: "Поминете со глушецот за да видите",
 
@@ -1333,7 +1303,7 @@ export const translations: Record<Language, TranslationDictionary> = {
     mixedUseBuilding: "Зграда со мешана намена со комерцијални и станбени простори",
     primeLocation: "Примарна градска локација со одлична пристапност",
     buildingFeatures: "Карактеристики на зградата:",
-    commercialSpaces: "Комерцијални простори на приземје",
+    constructionCommercialSpaces: "Комерцијални простори на приземје",
     residentialApartments: "Станбени апартмани на горните катови",
     rooftopTerrace: "Кровна тераса со панорамски поглед",
     modernDesignMaterials: "Модерен дизајн со премиум материјали",

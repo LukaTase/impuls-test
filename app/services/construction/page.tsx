@@ -228,7 +228,7 @@ export default function ConstructionPage() {
                     <ul className="space-y-3">
                       <li className="flex items-start">
                         <CheckCircle className="h-6 w-6 text-blue-400 mr-3 flex-shrink-0 mt-0.5" />
-                        <span className="text-lg">{t("commercialSpaces")}</span>
+                        <span className="text-lg">{t("constructionCommercialSpaces")}</span>
                       </li>
                       <li className="flex items-start">
                         <CheckCircle className="h-6 w-6 text-blue-400 mr-3 flex-shrink-0 mt-0.5" />
@@ -388,7 +388,7 @@ export default function ConstructionPage() {
                     <ul className="space-y-3">
                       <li className="flex items-start">
                         <CheckCircle className="h-6 w-6 text-blue-400 mr-3 flex-shrink-0 mt-0.5" />
-                        <span className="text-lg">{t("commercialSpaces")}</span>
+                        <span className="text-lg">{t("constructionCommercialSpaces")}</span>
                       </li>
                       <li className="flex items-start">
                         <CheckCircle className="h-6 w-6 text-blue-400 mr-3 flex-shrink-0 mt-0.5" />
@@ -455,7 +455,7 @@ export default function ConstructionPage() {
                     <ul className="space-y-3">
                       <li className="flex items-start">
                         <CheckCircle className="h-6 w-6 text-blue-400 mr-3 flex-shrink-0 mt-0.5" />
-                        <span className="text-lg">{t("commercialSpaces")}</span>
+                        <span className="text-lg">{t("constructionCommercialSpaces")}</span>
                       </li>
                        <li className="flex items-start">
                         <CheckCircle className="h-6 w-6 text-blue-400 mr-3 flex-shrink-0 mt-0.5" />
@@ -532,7 +532,7 @@ export default function ConstructionPage() {
                     <ul className="space-y-3">
                       <li className="flex items-start">
                         <CheckCircle className="h-6 w-6 text-blue-400 mr-3 flex-shrink-0 mt-0.5" />
-                        <span className="text-lg">{t("commercialSpaces")}</span>
+                        <span className="text-lg">{t("constructionCommercialSpaces")}</span>
                       </li>
                       <li className="flex items-start">
                         <CheckCircle className="h-6 w-6 text-blue-400 mr-3 flex-shrink-0 mt-0.5" />

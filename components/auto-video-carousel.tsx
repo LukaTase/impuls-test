@@ -258,7 +258,9 @@ export default function AutoVideoCarousel({
         {/* Videos - Only render the active video */}
         <div className="absolute inset-0 z-10">
           <video
-            ref={(el) => (videoRefs.current[activeIndex] = el)}
+            ref={(el) => {
+              videoRefs.current[activeIndex] = el
+            }}
             className="w-full h-full object-cover"
             onEnded={handleVideoEnd}
             muted={isMuted}
