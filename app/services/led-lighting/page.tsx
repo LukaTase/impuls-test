@@ -693,7 +693,7 @@ export default function LedLightingPage() {
             {/* Reference Category 3 */}
             <div className="bg-white p-6 rounded-xl shadow hover:shadow-md transition-all duration-300">
               <h3 className="text-xl font-bold mb-3 text-red-600">{t("retailHospitalityCategory")}</h3>
-              <p className="text-gray-600 mb-4">{t("retailHospitalityDesc")}</p>
+              <p className="text-gray-600 mb-4">{t("retailHospitalityReferenceDesc")}</p>
               <ul className="text-gray-700 space-y-1 mb-4">
                 <li className="flex items-center">
                   <Check className="h-4 w-4 text-red-600 mr-2 flex-shrink-0" />
@@ -759,7 +759,7 @@ export default function LedLightingPage() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
                 <h3 className="text-2xl font-bold text-white mb-2">{t("industrialWarehouseProject")}</h3>
-                <p className="text-white/80 mb-4">{t("industrialWarehouseDesc")}</p>
+                <p className="text-white/80 mb-4">{t("industrialWarehouseProjectDesc")}</p>
                 
               </div>
             </div>

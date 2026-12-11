@@ -23,6 +23,7 @@ export default function SiteHeader() {
     { name: "Terapot", href: "/services/terapot" },
     { name: "Ego Water", href: "/services/ego-water" },
     { name: "Multisit", href: "/services/multisit" },
+    { name: "Veloform", href: "/services/veloform" },
   ]
 
   return (

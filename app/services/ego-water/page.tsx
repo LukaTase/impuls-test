@@ -376,7 +376,7 @@ export default function EgoWaterPage() {
               <h2 className="text-3xl md:text-4xl font-bold mb-6">
                 <span className="text-blue-600">{t("ecoFriendlyPackaging")}</span>
               </h2>
-              <p className="text-gray-700 mb-6 text-lg">{t("ecoFriendlyDesc")}</p>
+              <p className="text-gray-700 mb-6 text-lg">{t("egoEcoFriendlyDesc")}</p>
               <ul className="space-y-4">
                 <li className="flex items-start">
                   <div className="bg-blue-100 p-2 rounded-full mr-3 mt-1">

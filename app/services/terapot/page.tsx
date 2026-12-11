@@ -17,12 +17,12 @@ import {
   Info,
 } from "lucide-react"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
-import { useContext, useEffect, useState } from "react"
-import { LanguageContext } from "@/components/language-context"
+import { useEffect, useState } from "react"
+import { useLanguage } from "@/components/language-context"
 import { getTranslation } from "@/lib/translations"
 
 export default function TerapotPage() {
-  const { language } = useContext(LanguageContext)
+  const { language } = useLanguage()
   const t = (key: string) => getTranslation(language, key)
   const [currentImage, setCurrentImage] = useState(0)
 
