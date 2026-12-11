@@ -22,6 +22,12 @@ const copy = {
       "Veloform supports projects from planning and production through transport and on-site implementation.",
     contact: "Discuss a project",
     official: "Visit Veloform",
+    galleryTitle: "Pavilion designs",
+    galleryModels: "A range of pavilion shapes and finishes for different locations.",
+    galleryVariant: "A compact self-service pavilion with an integrated ATM.",
+    galleryCredit: "Product imagery from Veloform.",
+    galleryAlt: "Several Veloform self-service pavilion models in different shapes and finishes",
+    variantAlt: "Dark Veloform self-service pavilion with blue and orange details",
   },
   mk: {
     eyebrow: "Мобилни самоуслужни простори",
@@ -39,6 +45,12 @@ const copy = {
       "Veloform ги поддржува проектите од планирање и производство, до транспорт и реализација на лице место.",
     contact: "Разговарајте за проект",
     official: "Посетете го Veloform",
+    galleryTitle: "Дизајни на павилјони",
+    galleryModels: "Различни форми и завршни обработки за различни локации.",
+    galleryVariant: "Компактен самоуслужен павилјон со интегриран банкомат.",
+    galleryCredit: "Фотографии на производи од Veloform.",
+    galleryAlt: "Неколку самоуслужни павилјони Veloform со различни форми и завршни обработки",
+    variantAlt: "Темносив самоуслужен павилјон Veloform со сини и портокалови детали",
   },
 } as const
 
@@ -93,6 +105,41 @@ export default function VeloformPage() {
           </div>
           <p className="text-pretty text-lg leading-relaxed text-gray-600">{content.intro}</p>
         </div>
+
+        <section className="mt-14 border-t border-gray-200 pt-8 md:mt-20" aria-labelledby="veloform-gallery-title">
+          <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
+            <h2 id="veloform-gallery-title" className="text-balance text-2xl font-bold tracking-tight md:text-3xl">
+              {content.galleryTitle}
+            </h2>
+            <p className="text-sm text-gray-500">{content.galleryCredit}</p>
+          </div>
+          <div className="grid gap-6 md:grid-cols-2">
+            <figure className="overflow-hidden rounded-lg bg-slate-50">
+              <div className="relative aspect-[4/3]">
+                <Image
+                  src="/veloform-projects.jpg"
+                  alt={content.galleryAlt}
+                  fill
+                  sizes="(min-width: 768px) 50vw, 100vw"
+                  className="object-contain p-4"
+                />
+              </div>
+              <figcaption className="px-5 pb-5 text-sm leading-relaxed text-gray-600">{content.galleryModels}</figcaption>
+            </figure>
+            <figure className="overflow-hidden rounded-lg bg-slate-50">
+              <div className="relative aspect-[4/3]">
+                <Image
+                  src="/veloform-variant.png"
+                  alt={content.variantAlt}
+                  fill
+                  sizes="(min-width: 768px) 50vw, 100vw"
+                  className="object-contain p-4"
+                />
+              </div>
+              <figcaption className="px-5 pb-5 text-sm leading-relaxed text-gray-600">{content.galleryVariant}</figcaption>
+            </figure>
+          </div>
+        </section>
 
         <div className="mt-14 grid gap-8 border-t border-gray-200 pt-8 md:mt-20 md:grid-cols-3 md:gap-10">
           {[content.robustTitle, content.flexibleTitle, content.completeTitle].map((title, index) => {
