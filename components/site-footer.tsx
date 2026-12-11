@@ -104,6 +104,11 @@ export default function SiteFooter() {
                   Multisit
                 </Link>
               </li>
+              <li>
+                <Link href="/services/veloform" className="text-gray-400 hover:text-white transition-colors">
+                  Veloform
+                </Link>
+              </li>
               
             </ul>
           </div>

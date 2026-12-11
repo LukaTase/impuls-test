@@ -5,7 +5,7 @@ import type React from "react"
 import { useState, useEffect } from "react"
 import Link from "next/link"
 import { ArrowRight } from "lucide-react"
-import { Lightbulb, Building, PresentationIcon, Palmtree, Droplets, Crown } from "lucide-react"
+import { Lightbulb, Building, PresentationIcon, Palmtree, Droplets, Crown, Landmark } from "lucide-react"
 
 interface Service {
   icon: React.ReactNode
@@ -115,6 +115,12 @@ export default function CircularServices() {
       name: "Ego Water",
       description: "Premium water solutions for residential and commercial applications.",
       link: "/services/ego-water",
+    },
+    {
+      icon: <Landmark className="h-10 w-10" />,
+      name: "Veloform",
+      description: "Secure self-service pavilions for banks and savings banks.",
+      link: "/services/veloform",
     },
     {
       icon: (
